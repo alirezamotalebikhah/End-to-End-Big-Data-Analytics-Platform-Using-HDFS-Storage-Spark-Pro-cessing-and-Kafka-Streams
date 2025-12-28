@@ -1,0 +1,99 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+*.iml
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data Files (بزرگ)
+*.csv
+*.parquet
+*.json
+*.jsonl
+data/*.csv
+data/*.parquet
+data/*.json
+
+# Hadoop & HDFS
+.hadoop/
+.hadoop-logs/
+namenode/
+datanode/
+
+# Spark
+spark/
+.spark/
+spark-warehouse/
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# Logs & Temp
+logs/
+*.log
+*.log.*
+temp/
+tmp/
+.cache/
+
+# System
+.env
+*.pem
+*.key
+.secret
+
+# OS
+.DS_Store
+Thumbs.db
+.directory
+
+# Specific to your project
+terminal_for_hadoop.txt
+.hadoop.env
+hadoop.env.local
+
+# Screenshots & Temp Files (اختیاری - اگر نمی‌خواهید figs هم ignore شود، این خط را حذف کنید)
+# figs/
